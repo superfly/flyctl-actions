@@ -16,7 +16,7 @@
     "@tsconfig/node24": "^24.0.4",
     "@tsconfig/strictest": "2.0.8",
     "@types/node": "25.4.0",
-    "@vercel/ncc": "0.38.4",
+    "@vercel/ncc": "0.45.0",
     "typescript": "5.9.3"
   },
   "packageManager": "pnpm@9.6.0"
